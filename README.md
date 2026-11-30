@@ -1,6 +1,12 @@
-# tone · design system
+# tone · referência de design
 
-A fonte única da interface da tone: cor, tipografia, espaço, raio, movimento, marca e as regras de uso. O site ([`toneorg/web`](https://github.com/toneorg/web)), o app e o produto para marcas instalam este repositório como dependência, numa versão fixa.
+Este repositório conserva os tokens, fontes, marca e regras visuais como referência histórica. Desde 29/11/2026, web, servidor e app mantêm e evoluem o design dentro de cada projeto; não instalam `@toneorg/design` nem executam `tone-design-check`.
+
+- Web: `toneorg/web`, em `src/design/`.
+- Servidor: `toneorg/extension`, em `apps/server/src/design/`.
+- App Expo: `toneorg/mobile`, em `src/theme/` e `assets/`.
+
+Mudanças de interface são feitas no projeto correspondente, sem publicar versões deste pacote. O repositório permanece disponível para consulta e ainda não foi arquivado. As instruções de instalação e lançamento abaixo documentam o funcionamento anterior.
 
 - **As regras** estão em [`DESIGN.md`](DESIGN.md) e nas fichas de [`components/`](components/README.md). É o que pessoa ou agente lê antes de mexer em interface.
 - **Os valores** estão em [`tokens/`](tokens) e saem gerados em `dist/`.
@@ -19,7 +25,7 @@ A fonte única da interface da tone: cor, tipografia, espaço, raio, movimento, 
 | `scripts/build.mjs` | Gera `dist/` |
 | `tests/` | Testes do gerador, da checagem e das regras de contraste |
 
-## Usar num produto
+## Uso anterior como pacote (histórico)
 
 ```sh
 pnpm add github:toneorg/design#v0.1.0   # ou: npm install github:toneorg/design#v0.1.0
@@ -63,7 +69,7 @@ Em cada produto:
 
 O CI falha se `dist/` não corresponde aos tokens.
 
-## Lançar uma versão
+## Lançamento de versões (histórico)
 
 ```sh
 npm version minor --no-git-tag-version   # ou patch, ou major
